@@ -1,12 +1,12 @@
 [
   {
     "id": "manuscript",
-    "date": "In preparation",
+    "date": "Dec 2026",
     "authors": "Tang, Z., Enriquez, J. S., Dutta, P., Bhattacharya, P. K., and Merényi, E.",
-    "title": "Characterization and Correction of Combined Urea and Noise Influence in Hyperpolarized ¹³C Pyruvate Magnetic Resonance Spectroscopy",
-    "venue": "",
-    "status": "Journal manuscript, in preparation",
-    "timelineLabel": "Ongoing",
+    "title": "Characterization and Correction of a Urea-Associated Background Offset in Hyperpolarized ¹³C Pyruvate Magnetic Resonance Spectroscopy",
+    "venue": "Journal of Magnetic Resonance Imaging",
+    "status": "Submitted",
+    "timelineLabel": "Under review",
     "ongoing": true,
     "image": ""
   },
