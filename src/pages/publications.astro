@@ -2,6 +2,10 @@
 /* src/pages/publications.astro */
 import BaseLayout from '../layouts/BaseLayout.astro';
 import publicationsData from '../data/publications.json';
+
+const monthIndex = { Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5, Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11 };
+const toSortKey = (d) => { const [m, y] = d.split(' '); return Number(y) * 12 + monthIndex[m]; };
+const sortedPubs = [...publicationsData].sort((a, b) => toSortKey(b.date) - toSortKey(a.date));
 ---
 
 <BaseLayout title="Publications — Ziting (Kay) Tang">
@@ -13,7 +17,7 @@ import publicationsData from '../data/publications.json';
       <main class="publications-timeline-wrapper">
         <div class="timeline-axis-line" aria-hidden="true"></div>
         
-        {publicationsData.map((pub) => {
+        {sortedPubs.map((pub) => {
           const formattedAuthors = pub.authors.replace(
             /(Tang, Z\.)/g, 
             '<strong class="highlight-author">$1</strong>'
